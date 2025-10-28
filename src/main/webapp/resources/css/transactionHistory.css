@@ -1,0 +1,81 @@
+@charset "UTF-8";
+/* ===== Transaction History Page ===== */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f3f7ff, #ffffff);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin: 60px auto;
+    width: 85%;
+    text-align: center;
+}
+
+h2 {
+    color: #0d47a1;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.no-tx {
+    color: #d32f2f;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+table {
+    border-collapse: collapse;
+    width: 85%;
+    margin: 0 auto 30px auto;
+    font-size: 16px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #1976d2;
+    color: white;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.debit td {
+    color: #d32f2f;
+    font-weight: 600;
+}
+
+.credit td {
+    color: #2e7d32;
+    font-weight: 600;
+}
+
+.btn {
+    background-color: #1976d2;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0d47a1;
+}
+
+.back-btn {
+    margin-top: 20px;
+}

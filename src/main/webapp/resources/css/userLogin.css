@@ -1,0 +1,100 @@
+@charset "UTF-8";
+/* ===== User Login Page Styling ===== */
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    width: 400px;
+    margin: 120px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    padding: 35px 40px;
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    color: #007bff;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+/* Horizontal line */
+hr {
+    border: 0;
+    height: 2px;
+    background: #007bff;
+    margin-bottom: 25px;
+}
+
+/* Form */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="password"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+    outline: none;
+}
+
+/* Submit Button */
+.btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Links */
+.alt-link {
+    margin-top: 20px;
+}
+
+.alt-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.alt-link a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,82 @@
+@charset "UTF-8";
+/* ===== Admin Dashboard Styling ===== */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #00a6ff, #007bff);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container.dashboard {
+    background-color: #fff;
+    padding: 50px 60px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    width: 500px;
+}
+
+/* Headings */
+h1 {
+    color: #007bff;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #444;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Highlighted Admin Name */
+.highlight {
+    color: #0056b3;
+    font-weight: bold;
+}
+
+/* Divider */
+hr {
+    border: none;
+    border-top: 2px solid #007bff;
+    width: 60%;
+    margin: 20px auto;
+}
+
+/* Dashboard Buttons Container */
+.dashboard-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* Buttons */
+.btn {
+    background-color: #007bff;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.04);
+}
+
+/* Logout Button */
+.logout {
+    background-color: #dc3545;
+}
+
+.logout:hover {
+    background-color: #b02a37;
+}

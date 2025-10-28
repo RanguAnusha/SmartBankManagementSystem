@@ -1,0 +1,101 @@
+@charset "UTF-8";
+/* ===== Admin Sign Up Page Styling ===== */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #00a6ff 20%, #007bff 80%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+/* Main container */
+.container {
+    background-color: #ffffff;
+    width: 420px;
+    padding: 40px 45px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+/* Title */
+.container h1 {
+    color: #007bff;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+/* Divider */
+.container hr {
+    border: none;
+    border-top: 2px solid #007bff;
+    width: 60%;
+    margin: 10px auto 25px auto;
+}
+
+/* Form Layout */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Input Fields */
+input[type="email"],
+input[type="password"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+    outline: none;
+}
+
+/* Submit Button */
+.btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Link Section */
+.alt-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.alt-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.alt-link a:hover {
+    text-decoration: underline;
+}
