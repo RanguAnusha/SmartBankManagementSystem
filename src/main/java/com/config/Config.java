@@ -39,9 +39,9 @@ public class Config {
 	public DataSource dataSource() {
 		DriverManagerDataSource dmds = new DriverManagerDataSource();
 		dmds.setDriverClassName("com.mysql.cj.jdbc.Driver");
-		dmds.setUrl("jdbc:mysql://localhost:3306/smartbankmanagementsystem");
+		dmds.setUrl("jdbc:mysql://127.0.0.1:3306/smartbankmanagementsystem");
 		dmds.setUsername("root");
-		dmds.setPassword("Shravan@123");
+		dmds.setPassword("admin");
 
 		return dmds;
 	}
@@ -62,7 +62,7 @@ public class Config {
 	private Properties jpaProperties() {
 		Properties props = new Properties();
 		props.setProperty("hibernate.hbm2ddl.auto", "update");
-		props.setProperty("hibernate.dialect", "org.hibernate.dialect.MySQL8Dialect");
+		props.setProperty("hibernate.dialect", "org.hibernate.dialect.MySQLDialect");
 		props.setProperty("hibernate.show_sql", "true");
 		return props;
 	}
@@ -85,8 +85,8 @@ public class Config {
 		mailSender.setHost("smtp.gmail.com");
 		mailSender.setPort(587);
 
-		mailSender.setUsername("machashravan550@gmail.com");
-		mailSender.setPassword("jbuj pcai bnbl tmyp");
+		mailSender.setUsername("ranguanusha14@gmail.com");
+		mailSender.setPassword("wlnc oumb zpav wwke");
 
 		Properties props = mailSender.getJavaMailProperties();
 		props.put("mail.smtp.auth", "true");

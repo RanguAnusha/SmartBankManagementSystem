@@ -76,8 +76,13 @@
 		</dependency>
 
 		<dependency>
-			<groupId>com</groupId>
-			<artifactId>SpringORM</artifactId>
+			<groupId>org.springframework</groupId>
+			<artifactId>spring-orm</artifactId>
+			<version>6.2.11</version>
+		</dependency>
+		<dependency>
+			<groupId>org.Hibernateapp</groupId>
+			<artifactId>Hibernate1</artifactId>
 			<version>0.0.1-SNAPSHOT</version>
 		</dependency>
 	</dependencies>
